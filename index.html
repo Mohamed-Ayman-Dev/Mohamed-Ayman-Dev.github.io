@@ -63,7 +63,7 @@
         "https://www.linkedin.com/in/mohamed-ayman-devv"
       ],
       "description": "Mid-Senior Flutter Developer based in Egypt. 4 years Flutter, over 5 years in software, 18+ production apps primarily for the Saudi market, and also the Egyptian market — from estimate to store release.",
-      "knowsAbout": ["Flutter", "Dart", "Clean Architecture", "BLoC", "Cubit", "Provider", "Riverpod", "Dio", "go_router", "Crashlytics", "Payments", "Agora", "Google Maps", "Apple Pay"]
+      "knowsAbout": ["Flutter", "Dart", "Clean Architecture", "BLoC", "Cubit", "Provider", "Riverpod", "Supabase", "Dio", "go_router", "Crashlytics", "Payments", "Agora", "Google Maps", "Apple Pay"]
     }
   ]
 }
@@ -482,6 +482,7 @@
   }
   .proj-grid.is-expanded .proj-card.is-extra:nth-of-type(10){animation-delay:.05s;}
   .proj-grid.is-expanded .proj-card.is-extra:nth-of-type(11){animation-delay:.12s;}
+  .proj-grid.is-expanded .proj-card.is-extra:nth-of-type(12){animation-delay:.19s;}
   .proj-grid.is-expanded .proj-card.is-extra.is-revealed{animation:none;}
   @keyframes projReveal{
     from{opacity:0; transform:translateY(18px);}
@@ -811,7 +812,7 @@
       <p class="section-kicker">02 / Work</p>
       <h2 class="display">Projects</h2>
       <div class="section-rule"></div>
-      <p class="section-lead">Social, marketplaces, booking, maps, payments, and camera/AR — different products, not one template.</p>
+      <p class="section-lead">Gaming, social, marketplaces, booking, maps, payments, and camera/AR — different products, not one template.</p>
     </div>
     <div class="proj-grid" id="projectGrid"></div>
     <div class="proj-more" id="projMore" hidden>
@@ -948,6 +949,8 @@
           <li>iOS &amp; Android store release</li>
           <li>App flavors / multiple binaries</li>
           <li>RTL, camera, maps, profiling</li>
+          <li>Supabase Auth &amp; Edge Functions</li>
+          <li>On-device ML Kit &amp; AI Vision</li>
         </ul>
       </div>
       <div class="skill-card">
@@ -966,7 +969,7 @@
         <ul>
           <li>Agora / Zego live video</li>
           <li>Pusher</li>
-          <li>Firebase Realtime</li>
+          <li>Supabase &amp; Firebase Realtime</li>
           <li>AR / camera filters</li>
           <li>In-app camera</li>
           <li>FCM &amp; deep linking</li>
@@ -1154,6 +1157,23 @@
   // Project screenshots live in assets/. If a file is missing, the card
   // falls back to the colored gradient + glyph automatically (onerror).
   const projects = [
+    { name:"GameKnox", roles:"Own product · Solo end-to-end", pc1:"#090d1a", pc2:"#162244",
+      stat:"iOS live · 200K+ IGDB catalog · EN / AR",
+      desc:"Personal gaming vault and social hub built end-to-end on Flutter and Supabase. Import libraries via multi-photo AI scan or Steam sync, track PC store deals & freebies with per-game alerts, compare common games with friends, and join squads through LFG feeds and realtime voice/photo chat — with on-device ML Kit news translation.",
+      tags:["Supabase","AI Photo Scan","Deals Radar","Realtime Chat","ML Kit"],
+      links:[
+        { label:"App Store", url:"https://apps.apple.com/us/app/gameknox/id6835559560" },
+        { label:"Website",   url:"https://gameknox.vercel.app/" },
+      ],
+      shots:[
+        { src:"assets/gameknox-1-home.webp",      label:"Discover & trending feed" },
+        { src:"assets/gameknox-2-vault.webp",     label:"Game vault & completion stats" },
+        { src:"assets/gameknox-3-details.webp",   label:"Game details & IGDB scores" },
+        { src:"assets/gameknox-4-community.webp", label:"Social hub & Squad LFG" },
+        { src:"assets/gameknox-5-years.webp",     label:"Games by Year archive" },
+        { src:"assets/gameknox-6-chat.webp",      label:"Realtime squad & DM chat" },
+      ],
+      glyph:'<path d="M12 3l7.5 4.3v9.4L12 21l-7.5-4.3V7.3L12 3z" stroke="white" stroke-width="1.6" fill="none"/><path d="M9.5 10.5L12 9l2.5 1.5v3L12 15l-2.5-1.5v-3z" fill="white"/>' },
     { name:"Vero", roles:"Customer & Provider apps", pc1:"#1c1612", pc2:"#2a2118",
       stat:"15.5K iOS · 1,000+ Android",
       desc:"Book a car wash or an AC wash — or gift the visit. Packages and wallet/Mada checkout; providers run a stepper with before/after photos.",
