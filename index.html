@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mohamed Ayman — Mid-Senior Flutter Developer</title>
+<title>Mohamed Ayman — Senior Flutter Developer</title>
 
 <!-- SEO -->
-<meta name="description" content="Mohamed Ayman — Mid-Senior Flutter Developer in Egypt. 4 years Flutter, over 5 years in software, 18+ production apps for the Saudi market and also Egypt — social, marketplaces, booking, maps, payments, and camera/AR. Clean Architecture and BLoC, from estimate to store release.">
+<meta name="description" content="Mohamed Ayman — Senior Flutter Developer in Cairo, Egypt. Shipping production iOS & Android apps since 2023 across Saudi Arabia and Egypt: 10+ products, 20+ live store listings, 45K+ downloads. Marketplaces, GCC payments (Mada, Apple Pay, Tabby, Tamara, HyperPay, PayTabs), realtime chat/video, Supabase Edge Functions, and Clean Architecture.">
 <meta name="author" content="Mohamed Ayman">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0A0D12">
@@ -16,18 +16,18 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="Mohamed Ayman">
-<meta property="og:title" content="Mohamed Ayman — Mid-Senior Flutter Developer">
-<meta property="og:description" content="Mid-Senior Flutter Developer in Egypt. 4 years Flutter, over 5 years in software, 18+ production apps — primarily Saudi market, also Egypt. Social, marketplaces, booking, maps, payments, camera/AR. Open to relocation &amp; remote.">
+<meta property="og:title" content="Mohamed Ayman — Senior Flutter Developer">
+<meta property="og:description" content="Senior Flutter Developer shipping production iOS &amp; Android apps across Saudi Arabia and Egypt: 10+ products, 20+ store listings, 45K+ downloads. Marketplaces, GCC payments, realtime chat/video, AR camera, and Supabase.">
 <meta property="og:url" content="https://mohamed-ayman-dev.github.io/">
 <meta property="og:image" content="https://mohamed-ayman-dev.github.io/assets/og-cover-v3.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Mohamed Ayman — Mid-Senior Flutter Developer">
+<meta property="og:image:alt" content="Mohamed Ayman — Senior Flutter Developer">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Mohamed Ayman — Mid-Senior Flutter Developer">
-<meta name="twitter:description" content="Mid-Senior Flutter Developer in Egypt. 4 years Flutter, over 5 years in software, 18+ production apps — primarily Saudi market, also Egypt. Social, marketplaces, booking, payments, camera/AR.">
+<meta name="twitter:title" content="Mohamed Ayman — Senior Flutter Developer">
+<meta name="twitter:description" content="Senior Flutter Developer — 10+ products, 20+ live store listings, 45K+ downloads across Saudi Arabia &amp; Egypt. GCC payments, two-sided marketplaces, realtime &amp; Supabase.">
 <meta name="twitter:image" content="https://mohamed-ayman-dev.github.io/assets/og-cover-v3.png">
-<meta name="twitter:image:alt" content="Mohamed Ayman — Mid-Senior Flutter Developer">
+<meta name="twitter:image:alt" content="Mohamed Ayman — Senior Flutter Developer">
 
 <!-- Favicon -->
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230A0D12'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle' fill='%23F2F5FA' font-family='sans-serif' font-weight='bold'%3EM%3C/text%3E%3C/svg%3E">
@@ -50,20 +50,20 @@
       "@type": "Person",
       "@id": "https://mohamed-ayman-dev.github.io/#person",
       "name": "Mohamed Ayman",
-      "jobTitle": "Mid-Senior Flutter Developer",
+      "jobTitle": "Senior Flutter Developer",
       "email": "mohamed.ayman.devv@gmail.com",
       "telephone": "+201146574367",
       "url": "https://mohamed-ayman-dev.github.io/",
       "image": "https://mohamed-ayman-dev.github.io/assets/og-cover-v3.png",
       "address": { "@type": "PostalAddress", "addressLocality": "Cairo", "addressCountry": "EG" },
       "alumniOf": { "@type": "CollegeOrUniversity", "name": "Helwan University" },
-      "worksFor": { "@type": "Organization", "name": "Topline", "url": "https://topline.com.sa/" },
+      "worksFor": { "@type": "Organization", "name": "Wady", "url": "https://wady.sa/" },
       "sameAs": [
         "https://github.com/Mohamed-Ayman-Dev",
         "https://www.linkedin.com/in/mohamed-ayman-devv"
       ],
-      "description": "Mid-Senior Flutter Developer based in Egypt. 4 years Flutter, over 5 years in software, 18+ production apps primarily for the Saudi market, and also the Egyptian market — from estimate to store release.",
-      "knowsAbout": ["Flutter", "Dart", "Clean Architecture", "BLoC", "Cubit", "Provider", "Riverpod", "Supabase", "Dio", "go_router", "Crashlytics", "Payments", "Agora", "Google Maps", "Apple Pay"]
+      "description": "Senior Flutter Developer based in Cairo, Egypt. Shipping production apps since 2023 across Saudi Arabia and Egypt — 10+ products, 20+ live store listings, and 45K+ downloads.",
+      "knowsAbout": ["Flutter", "Dart", "Clean Architecture", "BLoC", "Cubit", "Provider", "Riverpod", "Supabase Edge Functions", "Pusher", "Agora", "ZegoCloud", "Banuba AR", "AppsFlyer", "HyperPay", "Tabby", "Tamara", "PayTabs", "MyFatoorah", "Mada", "Apple Pay", "Google Maps"]
     }
   ]
 }
@@ -92,6 +92,7 @@
   html{scroll-behavior:smooth; background:var(--bg);}
   body{
     margin:0;
+    overflow-x:clip;
     background:var(--bg);
     color:var(--text);
     font-family:"Instrument Sans",system-ui,sans-serif;
@@ -127,7 +128,7 @@
     display:grid; grid-template-columns:1fr auto 1fr; align-items:center; gap:16px;
   }
   .logo{
-    justify-self:start;
+    justify-self:start; white-space:nowrap;
     font-size:11px; font-weight:600; color:var(--text);
     letter-spacing:0.18em; text-transform:uppercase; flex-shrink:0;
   }
@@ -435,7 +436,9 @@
     padding:12px 16px; border-bottom:1px solid rgba(242,245,250,0.12);
     font-family:"Instrument Sans",system-ui,sans-serif; font-size:12px; color:#A7B4B8;
   }
+  #archFile{min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;}
   .arch-copy{
+    flex-shrink:0;
     background:transparent; border:1px solid rgba(242,245,250,0.14); color:#A7B4B8;
     border-radius:8px; padding:4px 10px; cursor:pointer; font-size:11px;
     letter-spacing:0.08em; text-transform:uppercase;
@@ -659,11 +662,21 @@
     .shot-strip{height:240px;}
     .proj-grid{grid-template-columns:1fr;}
     .arch-principles{grid-template-columns:1fr;}
+    .nav-hire{display:none;}
+    .hero-stats{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); width:100%;}
+    .hero-stat, .hero-stat + .hero-stat{padding:0 6px; min-width:0;}
+    .hero-stat b{font-size:15px; white-space:normal;}
+    .hero-stat span{font-size:11px; line-height:1.3;}
   }
   @media (max-width:480px){
     .skills-grid{grid-template-columns:1fr;}
     .about-chips{grid-template-columns:1fr;}
     .contact-card{padding:48px 24px;}
+    .nav-inner{padding:14px 16px; gap:8px;}
+    .logo{letter-spacing:0.12em; font-size:10.5px;}
+    .nav-actions{gap:6px;}
+    .nav-hire,.nav-cv{padding:0 11px; font-size:11px; min-height:34px;}
+    .to-top{right:14px; bottom:14px; width:38px; height:38px;}
   }
   @media (prefers-reduced-motion:reduce){
     *{animation-duration:0.01ms !important; transition-duration:0.01ms !important;}
@@ -735,10 +748,10 @@
       </div>
     </div>
     <h1 class="display">Mohamed <span class="accent">Ayman</span></h1>
-    <h2>Mid-Senior Flutter Developer</h2>
-    <p>Building scalable, production-grade mobile applications with pragmatic architecture and adaptive state management (BLoC, Cubit, Riverpod). Backed by 5+ years in software and 18+ live store listings, I excel at turning complex product scopes — real-time communication, live video, and multi-vendor workflows — into clean, maintainable codebases while leading sprint technical delivery. Based in Egypt; open to relocation &amp; remote.</p>
+    <h2>Senior Flutter Developer</h2>
+    <p>Shipping production iOS and Android products end-to-end across Saudi Arabia and Egypt — two-sided marketplaces, on-demand dispatch, GCC payment stacks (Mada, Apple Pay, Tabby, Tamara, HyperPay, PayTabs), realtime Pusher/Agora/Zego flows, and Supabase Edge Functions. Pragmatic in architecture (Clean Architecture + BLoC where scale demands it; lean Cubit/Provider where velocity wins) and experienced leading mobile delivery with clients. Based in Cairo; open to relocation &amp; remote.</p>
     <div class="cta-row">
-      <a class="btn btn-primary" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=mohamed.ayman.devv@gmail.com&amp;su=Hi%20Mohamed" target="_blank" rel="noopener">Contact Me</a>
+      <a class="btn btn-primary" href="#contact">Contact Me</a>
       <a class="btn btn-ghost" href="#projects">View Projects</a>
       <a class="btn btn-ghost" href="assets/Mohamed_Ayman_Flutter_Developer_CV.pdf" target="_blank" rel="noopener">CV</a>
     </div>
@@ -749,7 +762,7 @@
       <a class="social-icon" href="https://www.linkedin.com/in/mohamed-ayman-devv" target="_blank" rel="noopener" aria-label="LinkedIn">
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.94 5a2 2 0 11-4-.002 2 2 0 014 .002zM7 8.48H3V21h4V8.48zm6.32 0H9.34V21h3.94v-6.57c0-3.66 4.77-3.96 4.77 0V21H22v-7.93c0-6.17-7.06-5.94-8.68-2.91V8.48z"/></svg>
       </a>
-      <a class="social-icon" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=mohamed.ayman.devv@gmail.com&amp;su=Hi%20Mohamed" target="_blank" rel="noopener" aria-label="Email Mohamed at mohamed.ayman.devv@gmail.com">
+      <a class="social-icon" href="mailto:mohamed.ayman.devv@gmail.com" aria-label="Email Mohamed at mohamed.ayman.devv@gmail.com">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
       </a>
       <a class="social-icon" href="tel:+201146574367" aria-label="Phone">
@@ -758,9 +771,9 @@
     </div>
     </div>
     <div class="hero-stats">
-      <div class="hero-stat"><b>5+ years</b><span>in software</span><span class="fine">4 years in Flutter</span></div>
-      <div class="hero-stat"><b>18+</b><span>production apps</span></div>
-      <div class="hero-stat"><b>Open</b><span>on-site · remote · hybrid</span></div>
+      <div class="hero-stat"><b>4 years</b><span>in software</span><span class="fine">Production Flutter since 2023</span></div>
+      <div class="hero-stat"><b>10+ products</b><span>20+ store listings · 45K+ downloads</span></div>
+      <div class="hero-stat"><b>Available</b><span>relocation · remote · immediate</span></div>
     </div>
     </div>
     </div>
@@ -776,17 +789,17 @@
     </div>
     <div class="about-grid">
       <div class="about-body reveal from-left">
-        <p>I'm a Mid-Senior Flutter Developer based in Egypt, with 4 years shipping production iOS and Android apps, and over 5 years in software. Shipped 18+ live store listings and 45K+ downloads across Saudi Arabia and Egypt — owning both customer and provider binaries from discovery to store releases.</p>
-        <p>I take a pragmatic, zero-dogma approach to software design: tailoring the architecture to project scale and deadlines. Whether a high-scale product demands full Clean Architecture with BLoC, or a lean MVP thrives on a streamlined two-layer setup with Cubit, Riverpod, or Provider — I choose the right tool for long-term maintainability without needless over-engineering.</p>
-        <p>I integrate seamlessly into existing teams and diverse codebases, adapting quickly to established conventions. Having served as the technical point of contact guiding estimates, architectural trade-offs, and delivery for 3-developer teams, I turn complex business requirements — GCC payments (Mada, Apple Pay, Tamara, Tabby), live video, real-time tracking, and maps — into dependable, production-ready software.</p>
+        <p>I'm a Senior Flutter Developer based in Cairo, shipping production iOS and Android apps since 2023 across Saudi Arabia and Egypt — 10+ commercial and solo products, 20+ live App Store and Google Play listings, and 45K+ downloads across customer, provider, rider, and merchant binaries.</p>
+        <p>I take a pragmatic, business-aware approach to mobile engineering: full Feature-First Clean Architecture with BLoC/Cubit, typed <code>ApiResult&lt;T&gt;</code> error handling, and automated unit/widget tests when domain complexity calls for it — and lean, modular Provider/Cubit foundations when shipping multi-app client portfolios on tight timelines.</p>
+        <p>Coming from a product analysis &amp; QA background and having led a 3-developer mobile team directly in weekly client demos, I handle ambiguous scopes end-to-end: GCC payment gateways (Mada, Apple Pay, Tabby, Tamara, HyperPay, PayTabs, Moyasar, MyFatoorah), AppsFlyer attribution &amp; cold-start deep linking, Pusher/Supabase realtime chat, Agora/Zego video, Banuba AR camera, and full store release ownership.</p>
         <div class="about-chips">
           <div class="about-chip">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2" stroke-linecap="round"/></svg>
-            <div><strong>4 years</strong><span>production Flutter</span></div>
+            <div><strong>Since 2023</strong><span>production Flutter · 4 yrs in software</span></div>
           </div>
           <div class="about-chip">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M10.5 18.5h3" stroke-linecap="round"/></svg>
-            <div><strong>18+ apps</strong><span>shipped to production</span></div>
+            <div><strong>10+ products</strong><span>20+ live store listings</span></div>
           </div>
           <div class="about-chip">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3v11m0 0l-4-4m4 4l4-4"/><path d="M4 18h16"/></svg>
@@ -829,30 +842,30 @@
       <h2 class="display">Experience</h2>
       <div class="section-rule"></div>
     </div>
-    <div class="timeline">
+        <div class="timeline">
 
-      <div class="tl-item">
+      <div class="tl-item current">
         <span class="tl-dot"></span>
         <div class="tl-card">
           <div class="tl-top">
             <div class="tl-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg></div>
             <div>
-              <div class="tl-role">Mid-Senior Flutter Developer</div>
-              <div class="tl-company"><a href="https://topline.com.sa/" target="_blank" rel="noopener">Topline</a></div>
+              <div class="tl-role">Senior Flutter Developer (Contract)<span class="tl-badge">Current</span></div>
+              <div class="tl-company"><a href="https://wady.sa/" target="_blank" rel="noopener">Wady</a></div>
             </div>
           </div>
           <div class="tl-meta">
-            <span>Jul 2024 — Jun 2026</span>
-            <span>Full-time</span>
-            <span>Saudi Arabia · Remote</span>
+            <span>Jan 2023 — Present</span>
+            <span>Long-term Contract · Project-based</span>
+            <span>Riyadh, Saudi Arabia · Remote</span>
           </div>
           <ul class="tl-list">
-            <li>Technical point of contact on the main client social platform: stories, realtime chat, groups, in-app camera, subscriptions, and paid creator video sessions (Pusher, Agora).</li>
-            <li>That was the large-scope product. Other Flutter client work still ran alongside when Topline asked — I wasn't locked to one codebase.</li>
-            <li>Split work across a 3-developer Flutter team, refactored an existing codebase, and held final say on BLoC and Clean Architecture.</li>
-            <li>Sat with the client on scope, blockers, and trade-offs across features — including AR / camera-filter vendors after they cut the existing SDK over cost.</li>
+            <li>Go-to mobile engineer for Wady's client portfolio: architected and shipped 9 two-sided commercial products (18+ App Store &amp; Google Play listings, 45K+ downloads) spanning RFQ spare-parts marketplaces, on-demand car/AC wash dispatch, custom e-commerce, salon/spa booking, workshop storefronts, and investor matching.</li>
+            <li>Own every product end-to-end across customer, provider, rider, and merchant binaries: client scoping, estimates, modular architecture, development, App Store / Play Console releases, and post-launch feature iterations.</li>
+            <li>Integrated the full GCC fintech stack in production: Mada, Visa, Apple Pay, Tabby &amp; Tamara BNPL, HyperPay, PayTabs native bridge, Moyasar, MyFatoorah, in-app wallets, QR tax invoices, and IBAN provider payouts.</li>
+            <li>Engineered AppsFlyer install-attribution referral loops, cold-start-safe AppLinks deep-link queues, persistent guest RFQ drafts, Pusher private-channel chat, QR voucher redemption, and Hive-cached REST layers (Dio).</li>
           </ul>
-          <div class="tag-row"><span class="tag">Flutter</span><span class="tag">BLoC/Cubit</span><span class="tag">Clean Architecture</span><span class="tag">Client-facing</span></div>
+          <div class="tag-row"><span class="tag">End-to-end Ownership</span><span class="tag">GCC Payments &amp; BNPL</span><span class="tag">Two-sided Marketplaces</span><span class="tag">AppsFlyer &amp; Deep Links</span><span class="tag">Pusher</span></div>
         </div>
       </div>
 
@@ -862,23 +875,22 @@
           <div class="tl-top">
             <div class="tl-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg></div>
             <div>
-              <div class="tl-role">Mid-Level Flutter Developer</div>
-              <div class="tl-company"><a href="https://wady.sa/" target="_blank" rel="noopener">Wady</a></div>
+              <div class="tl-role">Senior Flutter Developer (Mobile Lead)</div>
+              <div class="tl-company"><a href="https://topline.com.sa/" target="_blank" rel="noopener">Topline</a></div>
             </div>
           </div>
           <div class="tl-meta">
-            <span>Jan 2023 — Jul 2024</span>
-            <span>Part-time</span>
-            <span>Riyadh, Saudi Arabia</span>
+            <span>Jun 2024 — Jan 2026</span>
+            <span>Full-time · Dedicated to Timey</span>
+            <span>Saudi Arabia · Remote</span>
           </div>
           <ul class="tl-list">
-            <li>Shipped 10+ live store listings across two-sided marketplace, on-demand, and booking products — customer, provider, and merchant apps, not a single listing per brand.</li>
-            <li>Owned the full lifecycle: estimate, development, store release, then keep the listing live.</li>
-            <li>Designed the architecture and reusable components so a new client app didn't start from a blank project every time.</li>
-            <li>Real-time features, push notifications, deep linking, and REST (Dio) against the same backends the stores already depended on.</li>
-            <li>GCC payments in production: Mada, Visa, Tabby, Tamara, HyperPay, and in-app wallets — including payouts on the provider / merchant side.</li>
+            <li>Joined Timey (Snapchat-style social &amp; creator-economy platform) as a contractor and was hired full-time to lead mobile delivery when the client funded a dedicated engineering team.</li>
+            <li>Led a 3-developer Flutter squad: conducted technical interviews, split sprint deliverables, reviewed PRs, and refactored critical bottlenecks in a 400-file inherited codebase.</li>
+            <li>Served as the primary technical voice in weekly client demos — presenting shipped builds, negotiating scope, and driving vendor/cost trade-offs (evaluating Banuba vs. alternative AR face-filter SDKs and proposing native platform-channel paths).</li>
+            <li>Shipped custom Stories Studio (freehand draw, GIFs, QR stickers), On-This-Day Memories, paid creator video sessions (Agora RTC &amp; ZegoCloud) with server-synced timers, Coins/Credit wallets, IBAN withdrawals, People Nearby geo-chat, self-serve Ads, and screen-capture protection.</li>
           </ul>
-          <div class="tag-row"><span class="tag">Flutter</span><span class="tag">Payments</span><span class="tag">Wallets</span><span class="tag">Deep linking</span><span class="tag">Store release</span></div>
+          <div class="tag-row"><span class="tag">Mobile Team Lead</span><span class="tag">Agora &amp; ZegoCloud</span><span class="tag">Banuba AR Camera</span><span class="tag">Client Demos</span><span class="tag">Creator Economy</span></div>
         </div>
       </div>
 
@@ -893,16 +905,15 @@
             </div>
           </div>
           <div class="tl-meta">
-            <span>Feb 2022 — Apr 2023</span>
+            <span>Oct 2022 — Jun 2024</span>
             <span>Full-time</span>
             <span>Saudi Arabia · Remote</span>
           </div>
           <ul class="tl-list">
-            <li>Analyzed full products from inception to delivery, and I was the tester on the same work — not a separate QA lane. Tickets from the client, then I checked the release before it went out.</li>
-            <li>That included <a href="https://jak.sa.com/" target="_blank" rel="noopener">JAK F&amp;B</a> (B2B supply for cafes and hotels, plus the <a href="https://play.google.com/store/apps/details?id=com.entlq.jackdriver" target="_blank" rel="noopener">JAK Reman</a> driver app), <a href="https://rawand.com.sa/" target="_blank" rel="noopener">Rawand</a> (office equipment and printers), <a href="https://play.google.com/store/apps/details?id=com.entlq.talaacare" target="_blank" rel="noopener">Tala Care</a> (childcare), and <a href="https://play.google.com/store/apps/details?id=com.entlq.match" target="_blank" rel="noopener">Match</a> (football pitch booking).</li>
-            <li>Broke client asks into tickets and arranged them on the Trello board for the team — order, scope, and status — so engineering and the client were looking at the same work.</li>
+            <li>Owned product requirements from client discovery to release validation — translating business workflows into structured sprint backlogs with clear acceptance criteria, then executing pre-release QA across mobile and web.</li>
+            <li>Managed releases for <a href="https://jak.sa.com/" target="_blank" rel="noopener">JAK F&amp;B</a> (B2B hospitality supply &amp; <a href="https://play.google.com/store/apps/details?id=com.entlq.jackdriver" target="_blank" rel="noopener">JAK Reman</a> driver app), <a href="https://rawand.com.sa/" target="_blank" rel="noopener">Rawand</a>, <a href="https://play.google.com/store/apps/details?id=com.entlq.talaacare" target="_blank" rel="noopener">Tala Care</a>, and <a href="https://play.google.com/store/apps/details?id=com.entlq.match" target="_blank" rel="noopener">Match</a> (pitch booking).</li>
           </ul>
-          <div class="tag-row"><span class="tag">Analysis</span><span class="tag">QA</span><span class="tag">Trello</span><span class="tag">Client Comms</span></div>
+          <div class="tag-row"><span class="tag">Product Analysis</span><span class="tag">Release QA</span><span class="tag">Sprint Backlogs</span><span class="tag">Client Comms</span></div>
         </div>
       </div>
 
@@ -922,10 +933,9 @@
             <span>Remote</span>
           </div>
           <ul class="tl-list">
-            <li>Developed games and interactive experiences using Unreal Engine on freelance projects.</li>
-            <li>Worked on gameplay mechanics, level design, and prototyping across multiple project types.</li>
+            <li>Built interactive gameplay mechanics, level logic, and performance-conscious prototypes using Unreal Engine, C++, and Blueprints.</li>
           </ul>
-          <div class="tag-row"><span class="tag">Unreal Engine</span><span class="tag">Game Dev</span><span class="tag">C++</span><span class="tag">Blueprints</span></div>
+          <div class="tag-row"><span class="tag">Unreal Engine</span><span class="tag">C++</span><span class="tag">Blueprints</span></div>
         </div>
       </div>
 
@@ -941,69 +951,71 @@
       <h2 class="display">Skills &amp; Technologies</h2>
       <div class="section-rule"></div>
     </div>
-    <div class="skills-grid">
+        <div class="skills-grid">
       <div class="skill-card">
-        <div class="skill-head">Mobile Development</div>
+        <div class="skill-head">Mobile &amp; Platform</div>
         <ul>
-          <li>Flutter &amp; Dart</li>
-          <li>iOS &amp; Android store release</li>
-          <li>App flavors / multiple binaries</li>
-          <li>RTL, camera, maps, profiling</li>
-          <li>Supabase Auth &amp; Edge Functions</li>
-          <li>On-device ML Kit &amp; AI Vision</li>
+          <li>Flutter &amp; Dart (iOS, Android, Web)</li>
+          <li>App Store &amp; Play Console releases</li>
+          <li>App flavors &amp; multi-binary suites</li>
+          <li>Arabic RTL, localization &amp; bidi text</li>
+          <li>Custom Canvas export &amp; animations</li>
+          <li>Screen-capture protection &amp; security</li>
         </ul>
       </div>
       <div class="skill-card">
-        <div class="skill-head">Architecture &amp; State</div>
+        <div class="skill-head">Architecture &amp; Networking</div>
         <ul>
           <li>Feature-first Clean Architecture</li>
-          <li>BLoC / Cubit</li>
-          <li>Provider · Riverpod · GetIt</li>
-          <li>Repository / UseCase</li>
-          <li>go_router / auto_route</li>
-          <li>Dio</li>
+          <li>BLoC / Cubit · Provider · Riverpod</li>
+          <li>GetIt DI · Repository / UseCase</li>
+          <li>Typed ApiResult&lt;T&gt; &amp; Dio interceptors</li>
+          <li>Hive HTTP caching &amp; offline drafts</li>
+          <li>go_router · custom route guards</li>
         </ul>
       </div>
       <div class="skill-card">
-        <div class="skill-head">Realtime, Video &amp; AR</div>
-        <ul>
-          <li>Agora / Zego live video</li>
-          <li>Pusher</li>
-          <li>Supabase &amp; Firebase Realtime</li>
-          <li>AR / camera filters</li>
-          <li>In-app camera</li>
-          <li>FCM &amp; deep linking</li>
-        </ul>
-      </div>
-      <div class="skill-card">
-        <div class="skill-head">Payments</div>
+        <div class="skill-head">GCC Payments &amp; Fintech</div>
         <ul>
           <li>Mada · Visa · Apple Pay</li>
-          <li>Tabby · Tamara (BNPL)</li>
-          <li>HyperPay / PayTabs</li>
-          <li>In-app wallets</li>
-          <li>Payouts &amp; cash</li>
+          <li>Tabby &amp; Tamara (BNPL SDKs)</li>
+          <li>HyperPay · PayTabs · Moyasar · MyFatoorah</li>
+          <li>In-app wallets &amp; Coins/Credit ledgers</li>
+          <li>IBAN provider payouts &amp; commissions</li>
+          <li>VAT calculation &amp; QR PDF tax invoices</li>
         </ul>
       </div>
       <div class="skill-card">
-        <div class="skill-head">Product Surfaces &amp; Maps</div>
+        <div class="skill-head">Realtime, Video, AR &amp; AI</div>
         <ul>
-          <li>Google Maps &amp; Geolocation</li>
-          <li>Marketplace &amp; Photo RFQ</li>
-          <li>Booking, Dispatch &amp; Steppers</li>
-          <li>Social feeds, Stories &amp; Chat</li>
-          <li>QR scan &amp; Partner Vouchers</li>
-          <li>Referrals &amp; Deep Linking</li>
+          <li>Pusher private WebSocket channels</li>
+          <li>Supabase Edge Functions (TS) &amp; Realtime</li>
+          <li>Agora RTC &amp; ZegoCloud video calls</li>
+          <li>Banuba AR face filters &amp; Stories Studio</li>
+          <li>Gemini Vision AI scan &amp; Steam OpenID</li>
+          <li>Voice notes, stickers &amp; live presence</li>
         </ul>
       </div>
       <div class="skill-card">
-        <div class="skill-head">Testing &amp; Quality</div>
+        <div class="skill-head">Growth, Maps &amp; Operations</div>
         <ul>
-          <li>Unit Testing (flutter_test)</li>
-          <li>State Testing (bloc_test)</li>
-          <li>Widget Testing</li>
-          <li>Crashlytics &amp; Error Tracking</li>
-          <li>Code Reviews &amp; QA Validation</li>
+          <li>AppsFlyer install &amp; referral attribution</li>
+          <li>Cold-start AppLinks deep-link queues</li>
+          <li>Google Maps, Places &amp; live dispatch</li>
+          <li>Multi-part Photo RFQ &amp; line-item bids</li>
+          <li>QR voucher scanning &amp; Scratch-to-win</li>
+          <li>Multi-branch vendor KYC &amp; staff roles</li>
+        </ul>
+      </div>
+      <div class="skill-card">
+        <div class="skill-head">Quality &amp; Delivery</div>
+        <ul>
+          <li>Unit &amp; widget testing (flutter_test)</li>
+          <li>Regression &amp; ranking algorithm tests</li>
+          <li>Firebase Crashlytics, Analytics &amp; FCM</li>
+          <li>Code reviews &amp; legacy refactoring</li>
+          <li>Client demos, estimates &amp; sprint splits</li>
+          <li>AI-augmented engineering workflows</li>
         </ul>
       </div>
     </div>
@@ -1039,6 +1051,12 @@
         <button type="button" class="arch-chip" data-arch="featureDi">Feature DI</button>
         <button type="button" class="arch-chip" data-arch="locator">Global locator</button>
         <button type="button" class="arch-chip" data-arch="main">Locator service</button>
+      </div>
+      <div class="arch-group">
+        <span class="arch-cat">Production patterns</span>
+        <button type="button" class="arch-chip" data-arch="deeplink">Cold-start deep links</button>
+        <button type="button" class="arch-chip" data-arch="pusher">Pusher channels</button>
+        <button type="button" class="arch-chip" data-arch="ranker">Taste recommendation</button>
       </div>
     </div>
     <div class="arch-code reveal">
@@ -1096,17 +1114,7 @@
       <div class="edu-meta">2018 — 2021 · Cairo, Egypt</div>
       <p class="edu-note">Came into software through analysis and QA, then Flutter.</p>
     </div>
-    <div class="edu-card reveal">
-      <div class="edu-top">
-        <div class="edu-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg></div>
-        <div>
-          <div class="edu-degree">Continuous Professional Development</div>
-          <div class="edu-school">Udemy &amp; Industry Specializations</div>
-        </div>
-      </div>
-      <div class="edu-meta">Advanced Flutter Architecture &amp; Clean Code</div>
-      <p class="edu-note">Self-directed mastery across Flutter architecture, reactive state management (BLoC/Cubit), performance profiling, and clean code principles.</p>
-    </div>
+
     </div>
   </section>
 
@@ -1118,11 +1126,11 @@
       <h2 class="display">Let's build something that ships.</h2>
       <p>Open to Flutter roles — relocation or remote. If you need someone who can own the mobile product from a messy brief to a live listing, start here. I usually reply the same day.</p>
       <div class="contact-links">
-        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=mohamed.ayman.devv@gmail.com&amp;su=Hi%20Mohamed" target="_blank" rel="noopener">✉ mohamed.ayman.devv@gmail.com</a>
-        <a href="tel:+201146574367">☎ +20 114 657 4367</a>
+        <a href="https://wa.me/201146574367" target="_blank" rel="noopener">WhatsApp · +20 114 657 4367</a>
+        <a href="mailto:mohamed.ayman.devv@gmail.com">✉ mohamed.ayman.devv@gmail.com</a>
         <a href="https://www.linkedin.com/in/mohamed-ayman-devv" target="_blank" rel="noopener">LinkedIn</a>
         <a href="https://github.com/Mohamed-Ayman-Dev" target="_blank" rel="noopener">GitHub</a>
-        <a href="assets/Mohamed_Ayman_Flutter_Developer_CV.pdf" target="_blank" rel="noopener">CV ↗</a>
+        <a href="assets/Mohamed_Ayman_Flutter_Developer_CV.pdf" target="_blank" rel="noopener">Download CV ↗</a>
       </div>
     </div>
     </div>
@@ -1157,10 +1165,10 @@
   // Project screenshots live in assets/. If a file is missing, the card
   // falls back to the colored gradient + glyph automatically (onerror).
   const projects = [
-    { name:"Vero", roles:"Customer & Provider apps", pc1:"#1c1612", pc2:"#2a2118",
+    { name:"Vero", roles:"Customer & Provider apps · Dual-vertical booking", pc1:"#1c1612", pc2:"#2a2118",
       stat:"15.5K iOS · 1,000+ Android",
-      desc:"Book a car wash or an AC wash — or gift the visit. Packages and wallet/Mada checkout; providers run a stepper with before/after photos.",
-      tags:["Wallet / Mada","Gift flow","Job stepper","Maps"],
+      desc:"Two service engines in one customer app: mobile car wash (multi-vehicle garage by size/color, recurring wash subscriptions) and residential/B2B AC cleaning (unit-type pricing, quantity add-ons, dedicated company address flows). Checkout covers Mada, Apple Pay, Tamara, wallet top-ups, giftable packages, VAT/coupon summaries, and PDF invoices — paired with a technician app for work-area routing, customer pin navigation, job steppers, and daily stats.",
+      tags:["Car & B2B AC Wash","Wallet · Mada · Tamara","Gift Packages","Provider Stepper","PDF Invoices"],
       links:[
         { group:"Customer", label:"App Store",   url:"https://apps.apple.com/us/app/%D9%81%D9%8A%D8%B1%D9%88-vero/id6737767544" },
         { group:"Customer", label:"Google Play", url:"https://play.google.com/store/apps/details?id=com.wady.vero" },
@@ -1175,10 +1183,10 @@
         { src:"assets/vero-1-splash.png",         label:"Splash & branding" },
       ],
       glyph:'<path d="M4 15c0-5 3.5-9 8-9s8 4 8 9" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round"/><circle cx="8" cy="17" r="1.5" fill="white"/><circle cx="16" cy="17" r="1.5" fill="white"/>' },
-    { name:"GTech", roles:"Customer & Merchant apps", pc1:"#1a1a1a", pc2:"#262626",
-      stat:"1.8K+ iOS · 500+ Android · RFQ marketplace",
-      desc:"Owners request parts by photo and spec. Merchants bid per item — availability, VAT, delivery — then fulfill pickup or courier, with in-app chat on Pusher. Marketing deep links open an order or a store, depending on the campaign.",
-      tags:["Photo RFQ","Per-item bids","Pusher","Deep links"],
+    { name:"GTech", roles:"Customer & Merchant apps · Quote-to-order RFQ", pc1:"#1a1a1a", pc2:"#262626",
+      stat:"1.8K+ iOS · 500+ Android · 4 store listings",
+      desc:"Two-sided auto-parts RFQ marketplace. Buyers submit multi-part requests with photos, OEM part numbers, VIN/car profiles, and new/used condition — backed by persistent guest draft caching across OTP login. Merchants bid per line item (price, VAT, warranty, pickup vs. courier); buyers accept partial or full quotes, negotiate via Pusher private-channel chat, and route straight to stores or orders via a cold-start-safe deep-link queue. Includes merchant KYC, IBAN payouts, commission settlement, and paid store plans.",
+      tags:["Multi-part Photo RFQ","Guest Draft Cache","Line-item Bidding","Pusher Chat","Cold-start Deep Links"],
       links:[
         { group:"Customer", label:"App Store",   url:"https://apps.apple.com/us/app/gtech-%D8%BA%D9%8A%D8%A7%D8%B1%D8%AA%D9%83/id6761782045" },
         { group:"Customer", label:"Google Play", url:"https://play.google.com/store/apps/details?id=com.wady.ghiartech" },
@@ -1193,13 +1201,14 @@
         { src:"assets/gtech-5-splash.png",  label:"Splash & branding" },
       ],
       glyph:'<path d="M14.7 6.3a3.5 3.5 0 00-4.9 4.2L4 16.3 5.7 18l5.8-5.8a3.5 3.5 0 004.2-4.9l-2 2-1.4-1.4 2-2z" fill="white"/>' },
-    { name:"GameKnox", roles:"Own product · Solo end-to-end", pc1:"#090d1a", pc2:"#162244",
-      stat:"iOS live · 200K+ IGDB catalog · EN / AR",
-      desc:"Personal gaming vault and social hub built end-to-end on Flutter and Supabase. Import libraries via multi-photo AI scan or Steam sync, track PC store deals & freebies with per-game alerts, compare common games with friends, and join squads through LFG feeds and realtime voice/photo chat — with on-device ML Kit news translation.",
-      tags:["Supabase","AI Photo Scan","Deals Radar","Realtime Chat","ML Kit"],
+    { name:"GameKnox", roles:"Own product · Solo end-to-end + Web Admin", pc1:"#090d1a", pc2:"#162244",
+      stat:"iOS & Android live (v1.7) · 200K+ IGDB catalog · EN / AR",
+      desc:"Full-stack gaming vault & social hub built on Feature-First Clean Architecture (BLoC/Cubit), Supabase (Postgres, Auth, Realtime, 11 TypeScript Edge Functions), and 25 automated tests. Features a custom IGDB APICalypse query builder, Gemini Vision multi-photo shelf scan, Steam OpenID library sync, a multi-signal taste recommendation engine, PC Deals Radar (ITAD price drops & push alerts), Common Games friend matching, offscreen canvas Tier List PNG export, Squad LFG feeds with voice-note chat, and a Flutter Web admin dashboard.",
+      tags:["11 Supabase Edge Fns","Clean Arch · 25 Tests","Gemini Vision & Steam","Recommendation Engine","Voice Chat & Tier Lists"],
       links:[
-        { label:"App Store", url:"https://apps.apple.com/us/app/gameknox/id6835559560" },
-        { label:"Website",   url:"https://gameknox.vercel.app/" },
+        { label:"App Store",   url:"https://apps.apple.com/us/app/gameknox/id6835559560" },
+        { label:"Google Play", url:"https://play.google.com/store/apps/details?id=com.gameknox.app" },
+        { label:"Website",     url:"https://gameknox.vercel.app/" },
       ],
       shots:[
         { src:"assets/gameknox-1-home.webp",      label:"Discover & trending feed" },
@@ -1210,28 +1219,10 @@
         { src:"assets/gameknox-6-chat.webp",      label:"Realtime squad & DM chat" },
       ],
       glyph:'<path d="M12 3l7.5 4.3v9.4L12 21l-7.5-4.3V7.3L12 3z" stroke="white" stroke-width="1.6" fill="none"/><path d="M9.5 10.5L12 9l2.5 1.5v3L12 15l-2.5-1.5v-3z" fill="white"/>' },
-    { name:"Invastro", roles:"Idea Owner & Investor apps", pc1:"#0a1a3d", pc2:"#0d2a6b",
-      stat:"Owners × investors",
-      desc:"List a project or find capital — filter by city, sector, and funding, then chat in-app on Pusher without sharing a phone number.",
-      tags:["Capital matching","Pusher chat","City / sector filters","Private chat"],
-      coverPos:"center 46%",
-      links:[
-        { label:"App Store",   url:"https://apps.apple.com/us/app/invastro/id6769418304" },
-        { label:"Google Play", url:"https://play.google.com/store/apps/details?id=com.wady.invastro" },
-      ],
-      shots:[
-        { src:"assets/invastro-2-browse.png", label:"Browse & filter opportunities" },
-        { src:"assets/invastro-3-detail.png", label:"Opportunity detail & capital" },
-        { src:"assets/invastro-6-chat.png",   label:"Direct chat with owners" },
-        { src:"assets/invastro-4-create.png", label:"Create a listing" },
-        { src:"assets/invastro-5-manage.png", label:"Manage listings & views" },
-        { src:"assets/invastro-1-splash.png", label:"Splash & branding" },
-      ],
-      glyph:'<path d="M12 3l7 4v10l-7 4-7-4V7l7-4z" stroke="white" stroke-width="1.6" fill="none"/><path d="M12 8v8M8.5 10v4M15.5 10v4" stroke="white" stroke-width="1.6" stroke-linecap="round"/>' },
-    { name:"Captainz", roles:"Customer & Rider apps", pc1:"#3d2412", pc2:"#5a3419",
+    { name:"Captainz", roles:"Customer & Rider apps · 4 store listings", pc1:"#3d2412", pc2:"#5a3419",
       stat:"12K+ iOS · 10K+ Android · 4.4★ (227 reviews)",
-      desc:"Book a wash at a saved pin or buy a package. Pay from wallet or Mada, add extras, and redeem partner vouchers — riders take jobs on the map and climb a points board. Share the app: when enough people install through your link and complete a first order, you get a gift. Deep links carry the invite.",
-      tags:["Referrals","Deep links","Maps","Wallet"],
+      desc:"High-volume on-demand car wash dispatch. Built an AppsFlyer install-attribution & deferred deep-linking referral loop that tracks invited users through first-order completion to unlock free wash rewards. Checkout integrates Tabby BNPL, Tamara, HyperPay, Mada, Apple Pay, wallet top-ups, wash packages, gift washes, Noon/Carrefour partner vouchers, and QR PDF tax invoices. Riders navigate to saved pins, advance job steppers, track date-filtered earnings charts, and compete on a live points leaderboard.",
+      tags:["AppsFlyer Attribution","Tabby · Tamara · HyperPay","Partner Vouchers","Rider Leaderboard","Hive HTTP Cache"],
       links:[
         { group:"Customer", label:"App Store",   url:"https://apps.apple.com/us/app/%D9%83%D8%A7%D8%A8%D8%AA%D9%86%D8%B2-captainz/id6751917300" },
         { group:"Customer", label:"Google Play", url:"https://play.google.com/store/apps/details?id=com.captainz.captainz" },
@@ -1251,10 +1242,28 @@
         { src:"assets/captains-10-leaderboard.png",   label:"Captain leaderboard" },
       ],
       glyph:'<path d="M12 3l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" fill="white"/>' },
-    { name:"Soapy", roles:"Customer & Captain apps", pc1:"#1c1612", pc2:"#2a2118",
+    { name:"Invastro", roles:"Idea Owner & Investor platform · Dual-role", pc1:"#0a1a3d", pc2:"#0d2a6b",
+      stat:"iOS & Android live · Capital matching",
+      desc:"Two-role investment marketplace inside one binary. Project owners publish multi-step listings with paid ad tiers (MyFatoorah), capital brackets, view counters, and privacy-first phone masking; investors filter by city, sector, and budget range, bookmark deals, and negotiate via Pusher private WebSocket channels (with file/image attachments) without exposing personal numbers. Also refactored into Laqetak, my public Clean Architecture + Cubit showcase.",
+      tags:["Owner × Investor Roles","Pusher Private Channels","MyFatoorah","Phone Masking","Clean Arch Showcase"],
+      coverPos:"center 46%",
+      links:[
+        { label:"App Store",   url:"https://apps.apple.com/us/app/invastro/id6769418304" },
+        { label:"Google Play", url:"https://play.google.com/store/apps/details?id=com.wady.invastro" },
+      ],
+      shots:[
+        { src:"assets/invastro-2-browse.png", label:"Browse & filter opportunities" },
+        { src:"assets/invastro-3-detail.png", label:"Opportunity detail & capital" },
+        { src:"assets/invastro-6-chat.png",   label:"Direct chat with owners" },
+        { src:"assets/invastro-4-create.png", label:"Create a listing" },
+        { src:"assets/invastro-5-manage.png", label:"Manage listings & views" },
+        { src:"assets/invastro-1-splash.png", label:"Splash & branding" },
+      ],
+      glyph:'<path d="M12 3l7 4v10l-7 4-7-4V7l7-4z" stroke="white" stroke-width="1.6" fill="none"/><path d="M12 8v8M8.5 10v4M15.5 10v4" stroke="white" stroke-width="1.6" stroke-linecap="round"/>' },
+    { name:"Soapy", roles:"Customer & Captain apps · Full GCC payment stack", pc1:"#1c1612", pc2:"#2a2118",
       stat:"5.68K iOS · 500+ Android",
-      desc:"Book a wash or a named package with extras included. Pay by Tabby, Mada, or wallet — captains run jobs from a date-filtered earnings dashboard.",
-      tags:["Tabby","Wallet","Packages","Earnings"],
+      desc:"Two-sided mobile car wash integrating Tabby, Tamara, HyperPay, Moyasar, Apple Pay, Mada, and an in-app wallet across single washes, recurring package subscriptions, and gift cards. Customers pick dynamic calendar time slots, reschedule bookings, share AppsFlyer referral invites, and download QR PDF invoices; captains run jobs from a status stepper with map navigation, salary/earnings breakdowns, and performance rankings.",
+      tags:["Tabby · Tamara · Moyasar","HyperPay & Apple Pay","Dynamic Slot Calendar","Captain Salary & Stats","AppsFlyer"],
       links:[
         { group:"Customer", label:"App Store",   url:"https://apps.apple.com/us/app/soapy-%D8%B3%D9%88%D8%A8%D9%8A/id6738302789" },
         { group:"Customer", label:"Google Play", url:"https://play.google.com/store/apps/details?id=sa.soapy.app" },
@@ -1270,10 +1279,10 @@
         { src:"assets/soapy-1-splash.png",            label:"Splash & branding" },
       ],
       glyph:'<path d="M12 3c3 4 5 7 5 10a5 5 0 01-10 0c0-3 2-6 5-10z" fill="white"/>' },
-    { name:"Magnet", roles:"Customer & Merchant apps", pc1:"#332008", pc2:"#4a2f0c",
-      stat:"Stores + custom orders",
-      desc:"Shop companies or freelancers — size, color, and made-to-measure requests. Merchants accept or reject, handle returns, and move orders waiting → preparing → out for delivery. Scratch a card, reveal the code, type it in, and claim the win.",
-      tags:["Scratch-to-win","Variants","Returns","Fulfillment"],
+    { name:"Magnet", roles:"Customer & Merchant apps · 4 store listings", pc1:"#332008", pc2:"#4a2f0c",
+      stat:"Multi-vendor stores · Custom & return pipelines",
+      desc:"Marketplace for companies and independent freelancers running three parallel order flows: multi-attribute catalog checkout (size/color variants, Mada/Apple Pay wallet charging, PDF invoices), made-to-measure custom orders with tailored specs and merchant quotes, and structured returns/refunds with paginated merchant approval queues and delivery steppers — plus interactive Scratch-to-Win promo cards that unlock instant coupon codes.",
+      tags:["3 Order Pipelines","Made-to-measure Specs","Returns & Refunds","Scratch-to-win","Wallet · Mada · Apple Pay"],
       links:[
         { group:"Customer", label:"App Store",   url:"https://apps.apple.com/us/app/magnet/id6746203011" },
         { group:"Customer", label:"Google Play", url:"https://play.google.com/store/apps/details?id=com.wady.magnet" },
@@ -1290,10 +1299,10 @@
         { src:"assets/magnet-4-intro.png",        label:"App intro" },
       ],
       glyph:'<path d="M7 4v7a5 5 0 0010 0V4" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round"/><path d="M7 4h3M14 4h3" stroke="white" stroke-width="1.6" stroke-linecap="round"/>' },
-    { name:"GlowUp", roles:"Customer & Provider apps", pc1:"#33101d", pc2:"#4a1a2b",
-      stat:"Men’s & women’s salon + spa",
-      desc:"Four verticals, timed services, then a barber or the cart. Pay wallet, Mada, or cash — shops accept or reject, add extras mid-job, and withdraw.",
-      tags:["Timed booking","Wallet","Payouts","Accept / reject"],
+    { name:"GlowUp", roles:"Customer & Salon Provider apps · 4 store listings", pc1:"#33101d", pc2:"#4a1a2b",
+      stat:"Men’s & women’s salon · Spa · Home service",
+      desc:"Four-vertical beauty & wellness booking platform with specialist/barber selection, nested sub-services, timed slot scheduling, and a native PayTabs SDK bridge (Mada & Apple Pay) alongside wallet and cash. The provider app separates owner vs. cashier role permissions, supports walk-in bookings, mid-job extra service upsells, revenue analytics, and IBAN payout withdrawal requests.",
+      tags:["PayTabs Native Bridge","Owner vs. Cashier Roles","Mid-job Upsells","IBAN Withdrawals","4 Verticals"],
       links:[
         { group:"Customer", label:"App Store",   url:"https://apps.apple.com/us/app/glow-up/id6615080351" },
         { group:"Customer", label:"Google Play", url:"https://play.google.com/store/apps/details?id=com.wady.naeima" },
@@ -1307,10 +1316,10 @@
         { src:"assets/glowup-2-splash.png",   label:"Splash & branding" },
       ],
       glyph:'<path d="M12 2v6M12 16v6M4.9 4.9l4.2 4.2M14.9 14.9l4.2 4.2M2 12h6M16 12h6M4.9 19.1l4.2-4.2M14.9 9.1l4.2-4.2" stroke="white" stroke-width="1.5" stroke-linecap="round"/>' },
-    { name:"WarshaStation", roles:"Customer & Vendor apps", pc1:"#181818", pc2:"#242424",
-      stat:"Storefront + vendor ops",
-      desc:"Each workshop is a store — services, parts, and rental. Book a slot or checkout. Vendors pass KYC, run branches and staff, redeem jobs by QR, and chat in-app on Pusher.",
-      tags:["KYC","QR redeem","Pusher chat","Vendor ops"],
+    { name:"WarshaStation", roles:"Customer & Vendor platform · Unified dual-role", pc1:"#181818", pc2:"#242424",
+      stat:"Workshop storefronts · Multi-branch vendor ops",
+      desc:"Automotive marketplace where each workshop runs a storefront spanning slot-booked services, spare parts, and rentals — complete with Workshop Stories (video compression & seen-tracking) and a customer vehicle garage. Vendors pass KYC onboarding, manage multiple branches and supervisors, issue store promo codes, chat with buyers, and redeem service vouchers via in-app QR scanning.",
+      tags:["Services · Parts · Rental","Multi-branch & Staff","QR Voucher Scanner","Workshop Stories","Vendor KYC"],
       links:[
         { label:"App Store",   url:"https://apps.apple.com/us/app/warshastation/id6744632393" },
         { label:"Google Play", url:"https://play.google.com/store/apps/details?id=com.warsha.warshastationnn" },
@@ -1326,10 +1335,10 @@
         { src:"assets/warsha-8-splash.png",     label:"Splash & branding" },
       ],
       glyph:'<rect x="4" y="10" width="16" height="6" rx="2" fill="white"/><circle cx="8" cy="18" r="1.6" fill="white"/><circle cx="16" cy="18" r="1.6" fill="white"/>' },
-    { name:"Timey", roles:"Client project", pc1:"#16120e", pc2:"#2e241a",
-      stat:"Social · creator booking · ads",
-      desc:"A client's social platform — stories, real-time chat on Pusher, and an in-app camera, plus paid video sessions with creators and a self-serve ads flow. Split work across a 3-developer Flutter team and held final say on technical decisions, including client trade-offs such as AR-filter vendor options when the existing SDK became a cost issue.",
-      tags:["Pusher chat","Agora","In-app camera","Ads"],
+    { name:"Timey", roles:"Client flagship · Mobile Team Lead (3-dev squad)", pc1:"#16120e", pc2:"#2e241a",
+      stat:"Social · AR Camera · Creator Video · Self-serve Ads",
+      desc:"Snapchat-style social & creator-monetization app (400+ Dart files). Integrated Banuba AR face filters (masks, beauty touch-up, HD capture), a custom Stories Studio (freehand drawing, GIFs, QR stickers), and On-This-Day Memories; delivered paid 1-on-1 creator video calls (Agora RTC & ZegoCloud) with server-synced timers, dual Coins/Credit wallets, subscriptions, IBAN withdrawals, People Nearby geo-chat, self-serve Ads, and screen-capture protection.",
+      tags:["Banuba AR Camera","Agora & Zego Video","Coins/Credit Wallets","Screen Protection","3-Dev Team Lead"],
       live:false,
       shots:[
         { src:"assets/timey-1-stories.jpg",  label:"Stories feed" },
@@ -1342,10 +1351,10 @@
         { src:"assets/timey-8-splash.jpg",   label:"Splash & branding" },
       ],
       glyph:'<circle cx="12" cy="12" r="8" stroke="white" stroke-width="1.6" fill="none"/><circle cx="12" cy="12" r="2.4" fill="white"/>' },
-    { name:"Nabtat Hasana", roles:"Produce e-commerce", pc1:"#181818", pc2:"#242424",
-      stat:"Catalog store · OpenCart",
-      desc:"Plants, vegetables, fruit, and dates — categories, subcategories, cart, coupons, gift vouchers, and a wishlist, wired to an OpenCart backend. RTL storefront in SAR.",
-      tags:["OpenCart","Catalog","Coupons","RTL"],
+    { name:"Nabtat Hasana", roles:"Produce e-commerce · OpenCart REST", pc1:"#181818", pc2:"#242424",
+      stat:"Arabic RTL storefront · Guest & member checkout",
+      desc:"Arabic RTL storefront for fresh produce, plants, and dates backed by OpenCart REST APIs — featuring guest-to-registered multi-step tabbed checkout, brand & nested category catalogs, debounced search, wishlists, coupons, gift vouchers, WebView payment callbacks, and forced-update gating.",
+      tags:["OpenCart REST","Guest-to-Member Checkout","Coupons & Gift Vouchers","Arabic RTL"],
       links:[
         { label:"App Store", url:"https://apps.apple.com/us/app/%D9%86%D8%A8%D8%AA%D8%A9-%D8%AD%D8%B3%D8%A7%D9%86%D8%A7/id6742134403" },
       ],
@@ -1358,10 +1367,10 @@
         { src:"assets/nabtat-6-cart.jpg",       label:"Cart, coupon & totals" },
       ],
       glyph:'<path d="M12 21s-6-4.5-6-9a6 6 0 0112 0c0 4.5-6 9-6 9z" fill="white"/>' },
-    { name:"Spicy Offers", roles:"Establishment companion", pc1:"#2a1a08", pc2:"#4a2c0c",
-      stat:"QR redeem · usage analytics",
-      desc:"Companion for venues on Spicy Offers. The shop shows a QR; subscribed customers scan it from the main app to take the discount. Venues then read weekly usage and sales from this app.",
-      tags:["QR redeem","Usage analytics","OTP","RTL"],
+    { name:"Spicy Offers", roles:"B2B Establishment companion", pc1:"#2a1a08", pc2:"#4a2c0c",
+      stat:"QR offer redemption · Weekly venue analytics",
+      desc:"Merchant companion app for partner venues on Spicy Offers. Venues sign in via OTP, present dynamic establishment QR codes for subscribed diners to redeem instant discounts, and monitor weekly redemption counts and sales analytics.",
+      tags:["B2B Venue Companion","QR Redemption","Weekly Sales Analytics","OTP Auth"],
       links:[
         { label:"Google Play", url:"https://play.google.com/store/apps/details?id=com.spicyoffers.facilitiesapp" },
       ],
@@ -1704,6 +1713,78 @@ Future<void> init() async {
   WidgetsFlutterBinding.ensureInitialized();
   await di.init();
   runApp(const MyApp());
+}` },
+    deeplink: { file: 'lib/core/sharing/deep_link_service.dart', code: `class DeepLinkService {
+  final _appLinks = AppLinks();
+  StreamSubscription<Uri>? _sub;
+  Uri? _pendingUri; // Queued on cold start until splash/auth finishes
+  bool _navigatorReady = false;
+
+  Future<void> init() async {
+    final initialUri = await _appLinks.getInitialLink();
+    if (initialUri != null) _pendingUri = initialUri;
+    _sub = _appLinks.uriLinkStream.listen(_routeUri);
+  }
+
+  void onNavigatorReady() {
+    _navigatorReady = true;
+    final pending = _pendingUri;
+    _pendingUri = null;
+    if (pending != null) _routeUri(pending);
+  }
+
+  void _routeUri(Uri uri) {
+    if (!_navigatorReady) { _pendingUri = uri; return; }
+    CampaignRouter.openTarget(uri.pathSegments, uri.queryParameters);
+  }
+}` },
+    pusher: { file: 'lib/features/chat/data/services/pusher_service.dart', code: `class PusherService {
+  static final PusherService instance = PusherService._();
+  PusherService._();
+
+  final Map<String, List<void Function(PusherEvent)>> _listeners = {};
+  PusherChannelsFlutter? _pusher;
+
+  Future<void> subscribePrivate(
+    String channel,
+    void Function(PusherEvent) onEvent,
+  ) async {
+    _listeners.putIfAbsent(channel, () => []).add(onEvent);
+    if (_listeners[channel]!.length == 1) {
+      await _pusher?.subscribe(channelName: channel);
+    }
+  }
+
+  void _dispatch(PusherEvent event) {
+    final handlers = _listeners[event.channelName];
+    if (handlers == null) return;
+    for (final fn in List.of(handlers)) fn(event);
+  }
+}` },
+    ranker: { file: 'lib/features/discovery/data/helpers/game_recommendation_engine.dart', code: `class PlayerTasteProfile {
+  final Set<int> excludedGameIds;
+  final Map<String, double> genreWeights;
+  final Map<String, double> developerWeights;
+  final Map<String, double> themeWeights;
+
+  const PlayerTasteProfile({
+    required this.excludedGameIds,
+    required this.genreWeights,
+    required this.developerWeights,
+    required this.themeWeights,
+  });
+
+  RecommendedGamePick scoreCandidate(GameModel game) {
+    double score = 0;
+    String? strongestStudio;
+    for (final dev in game.developers) {
+      final w = developerWeights[dev] ?? 0;
+      if (w > 0) { score += w * 2.4; strongestStudio ??= dev; }
+    }
+    for (final g in game.genres) score += (genreWeights[g] ?? 0) * 1.6;
+    for (final t in game.themes) score += (themeWeights[t] ?? 0) * 1.1;
+    return RecommendedGamePick(game: game, score: score, matchingStudio: strongestStudio);
+  }
 }` }
   };
   const archFile = document.getElementById('archFile');
