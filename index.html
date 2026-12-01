@@ -790,7 +790,7 @@
     <div class="about-grid">
       <div class="about-body reveal from-left">
         <p>I'm a Senior Flutter Developer based in Cairo, shipping production iOS and Android apps since 2023 across Saudi Arabia and Egypt — 10+ commercial and solo products, 20+ live App Store and Google Play listings, and 45K+ downloads across customer, provider, rider, and merchant binaries.</p>
-        <p>I take a pragmatic, business-aware approach to mobile engineering: full Feature-First Clean Architecture with BLoC/Cubit, typed <code>ApiResult&lt;T&gt;</code> error handling, and automated unit/widget tests when domain complexity calls for it — and lean, modular Provider/Cubit foundations when shipping multi-app client portfolios on tight timelines.</p>
+        <p>I take a pragmatic, business-aware approach to mobile engineering: full Feature-First Clean Architecture with BLoC/Cubit and typed <code>ApiResult&lt;T&gt;</code> error handling when domain complexity calls for it — and lean, modular Provider/Cubit foundations when shipping multi-app client portfolios on tight timelines.</p>
         <p>Coming from a product analysis &amp; QA background and having led a 3-developer mobile team directly in weekly client demos, I handle ambiguous scopes end-to-end: GCC payment gateways (Mada, Apple Pay, Tabby, Tamara, HyperPay, PayTabs, Moyasar, MyFatoorah), AppsFlyer attribution &amp; cold-start deep linking, Pusher/Supabase realtime chat, Agora/Zego video, Banuba AR camera, and full store release ownership.</p>
         <div class="about-chips">
           <div class="about-chip">
@@ -1010,8 +1010,8 @@
       <div class="skill-card">
         <div class="skill-head">Quality &amp; Delivery</div>
         <ul>
-          <li>Unit &amp; widget testing (flutter_test)</li>
-          <li>Regression &amp; ranking algorithm tests</li>
+          <li>Pre-release QA &amp; UAT validation</li>
+          <li>Technical interviews &amp; onboarding</li>
           <li>Firebase Crashlytics, Analytics &amp; FCM</li>
           <li>Code reviews &amp; legacy refactoring</li>
           <li>Client demos, estimates &amp; sprint splits</li>
@@ -1080,8 +1080,8 @@
         <p>Each feature owns its DI registration. Adding a new feature is one class plus one line in the global locator. Nothing else changes.</p>
       </div>
       <div class="arch-card">
-        <h3>Testable by design</h3>
-        <p>Constructor injection across all layers means any dependency can be swapped for a mock. No framework needed for unit tests.</p>
+        <h3>Decoupled by design</h3>
+        <p>Constructor injection across all layers keeps data sources, SDKs, and business logic loosely coupled — swapping a backend or provider never forces UI rewrites.</p>
       </div>
       <div class="arch-card">
         <h3>Single source of truth</h3>
@@ -1203,8 +1203,8 @@
       glyph:'<path d="M14.7 6.3a3.5 3.5 0 00-4.9 4.2L4 16.3 5.7 18l5.8-5.8a3.5 3.5 0 004.2-4.9l-2 2-1.4-1.4 2-2z" fill="white"/>' },
     { name:"GameKnox", roles:"Own product · Solo end-to-end + Web Admin", pc1:"#090d1a", pc2:"#162244",
       stat:"iOS & Android live (v1.7) · 200K+ IGDB catalog · EN / AR",
-      desc:"Full-stack gaming vault & social hub built on Feature-First Clean Architecture (BLoC/Cubit), Supabase (Postgres, Auth, Realtime, 11 TypeScript Edge Functions), and 25 automated tests. Features a custom IGDB APICalypse query builder, Gemini Vision multi-photo shelf scan, Steam OpenID library sync, a multi-signal taste recommendation engine, PC Deals Radar (ITAD price drops & push alerts), Common Games friend matching, offscreen canvas Tier List PNG export, Squad LFG feeds with voice-note chat, and a Flutter Web admin dashboard.",
-      tags:["11 Supabase Edge Fns","Clean Arch · 25 Tests","Gemini Vision & Steam","Recommendation Engine","Voice Chat & Tier Lists"],
+      desc:"Full-stack gaming vault & social hub built solo with AI-assisted workflows on Feature-First Clean Architecture (BLoC/Cubit) and Supabase (Postgres, Auth, Realtime, 11 TypeScript Edge Functions). Features a custom IGDB APICalypse query builder, Gemini Vision multi-photo shelf scan, Steam OpenID library sync, a multi-signal taste recommendation engine, PC Deals Radar (ITAD price drops & push alerts), Common Games friend matching, offscreen canvas Tier List PNG export, Squad LFG feeds with voice-note chat, and a Flutter Web admin dashboard.",
+      tags:["11 Supabase Edge Fns","Clean Arch · BLoC","Gemini Vision & Steam","Recommendation Engine","Voice Chat & Tier Lists"],
       links:[
         { label:"App Store",   url:"https://apps.apple.com/us/app/gameknox/id6835559560" },
         { label:"Google Play", url:"https://play.google.com/store/apps/details?id=com.gameknox.app" },
